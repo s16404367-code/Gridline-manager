@@ -1,0 +1,8 @@
+/* GRIDLINE local display font; relative to this CSS file. */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("./space-grotesk-latin-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}

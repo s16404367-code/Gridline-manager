@@ -1,0 +1,5 @@
+# Fictional circuit concept illustrations
+
+The 24 concept SVGs in this directory were generated for this project by `scripts/generate-fictional-maps.mjs` during the integration work. The script uses mathematical radial curves and a deterministic pseudorandom generator; it does not use external circuit outlines or other geometry as input. The images are fictional concept art, not real circuit maps, surveyed geometry, sector models or canonical racing lines. The assignment of a concept image and fictional name to a historical save key is an engineering compatibility mapping, not a factual association with the old key's real-world name.
+
+The earlier, separately supplied 24 real-circuit illustrations were marked **review only, not approved for runtime** by their own supplement and have been removed from this runtime copy. Their original archive remains untouched in the source evidence; previous save IDs are retained to avoid losing careers. The new images and names still require human visual similarity, trademark/name and rights review before public release. No claim of independent legal clearance or originality certification is made.

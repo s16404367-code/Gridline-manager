@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title desc">
+<title id="title">GRIDLINE mark</title><desc id="desc">An original teal racing line crossing three warm-neutral grid lines, ending at a coral marker.</desc>
+<g fill="none" stroke="#1E2B2F" stroke-width="6" stroke-linecap="round">
+<path d="M25 27h78M25 45h44M25 63h62"/>
+</g>
+<path d="M25 92h23c14 0 15-13 28-13s16 15 29 15h-4" fill="none" stroke="#1F6F78" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 83l8 11-8 10" fill="none" stroke="#1F6F78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="25" cy="92" r="6" fill="#E07A5F"/><circle cx="103" cy="94" r="6" fill="#F0A35A"/>
+</svg>
