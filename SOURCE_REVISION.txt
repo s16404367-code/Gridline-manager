@@ -1,4 +1,0 @@
-Source snapshot: Git commit a0d6e1a46c4ce01fc6117de6c565ddac5ab2c76e
-Snapshot mechanism: git archive of the clean tracked working source; .git, installed dependencies and generated dist are not included in SOURCE_PROJECT.
-Standalone static folder: output of npm run build and npm run check on that source.
-Status: NOT READY; engineering preview only. Original role archives are intentionally excluded.
