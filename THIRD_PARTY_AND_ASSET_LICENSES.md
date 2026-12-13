@@ -1,0 +1,13 @@
+# Third-party and asset provenance — review required
+
+No legal clearance, exclusivity, complete source-chain verification or rights-owner permission is asserted. The owner must commission suitable rights and name review before public distribution.
+
+- `SOURCE_PROJECT/docs/provenance/CURRENT_RUNTIME_ASSET_INVENTORY.csv` inventories the 66 files under `public/assets` by bytes, SHA-256 and known lineage. It is a byte inventory, **not** a complete author/licence/access-date ledger. `SHIPPED_ASSET_AUDIT.md` and `SHIPPED_ASSET_HASH_RECONCILIATION.csv` describe the previous runtime and are explicitly superseded for present artwork.
+- The 24 current `assets/maps/concept-*.svg` files were generated in this integration from mathematical curves by `scripts/generate-fictional-maps.mjs`, without external circuit geometry input. The names and art remain provisional: no human similarity, identity or trademark review. Historical save keys and imported result text can still carry real venue identifiers.
+- The separately supplied 24 real-circuit illustrations were explicitly review-only, with an upstream CC BY 4.0 repository notice and an unverified source chain. They are **not shipped as runtime images** here. The original supplement and its notices remain untouched in the protected source evidence; see `CONCEPT_VENUE_REPLACEMENT_2026-12.md`.
+- Space Grotesk and Atkinson Hyperlegible Next are self-hosted; SIL OFL 1.1 notices are in `SOURCE_PROJECT/public/assets/fonts/` and the static build. Retain those notices with the fonts.
+- Supplied V02/V03 project images and procedural audio are described in `SOURCE_PROJECT/public/assets/licenses/` and `SOURCE_PROJECT/docs/provenance/ROLE08_V02_ASSET_LICENSES_AND_ATTRIBUTION.md`. Byte matches to supplied records do not prove the contributor had all necessary rights. Human originality and audio listening/mix review are outstanding.
+- The selectively reused prototype RNG retains its MIT notice at `SOURCE_PROJECT/public/assets/licenses/TEAM_PRINCIPAL_PROTOTYPE_MIT.txt`. Other dev dependencies are pinned in `package-lock.json` and must have their licences reviewed before public release. No project-wide open-source licence is inferred.
+- The included development-method instruction files retain Addy Agent Skills, Ponytail and Unlazy licence files in `SOURCE_PROJECT/.agents/skills/`; Graphify Apache/MIT notices are included separately in `THIRD_PARTY_LICENSES/`. These are development aids, not runtime dependencies.
+
+`NAME_RESEARCH.md` is a small preliminary search, not legal advice, proof of availability or a selection. Obtain qualified multi-jurisdiction trademark, marketplace, phonetic and domain checks.
